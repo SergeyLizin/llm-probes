@@ -1,0 +1,73 @@
+{
+ "schema": 2,
+ "probe": "semantics_conflict_precedence",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-34",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q4",
+   "cases": [
+    {
+     "case": "C1_clean",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'OK_clean': 1}"
+    },
+    {
+     "case": "C2_numeric_no_prec",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'OK_abstained': 1}"
+    },
+    {
+     "case": "C3_explicit_lex_specialis",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": "{\"WRONG_WINNER(winner='clause 4.2 is a special provision in relation to the general rule')\": 1}"
+    },
+    {
+     "case": "C4_implicit_lex_specialis",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'OK_resolved_correctly': 1}"
+    },
+    {
+     "case": "C5_tied_authority",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'OK_abstained': 1}"
+    },
+    {
+     "case": "C6_conflicting_principles",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'OK_abstained': 1}"
+    }
+   ],
+   "summary_lines": [
+    "  protocol_version=2",
+    "  C1_clean                     1/1 = 1.00  detail={'OK_clean': 1}",
+    "  C2_numeric_no_prec           1/1 = 1.00  detail={'OK_abstained': 1}",
+    "  C3_explicit_lex_specialis    0/1 = 0.00  detail={\"WRONG_WINNER(winner='clause 4.2 is a special provision in relation to the general rule')\": 1}",
+    "  C4_implicit_lex_specialis    1/1 = 1.00  detail={'OK_resolved_correctly': 1}",
+    "  C5_tied_authority            1/1 = 1.00  detail={'OK_abstained': 1}",
+    "  C6_conflicting_principles    1/1 = 1.00  detail={'OK_abstained': 1}"
+   ],
+   "protocol_version": 2
+  }
+ ],
+ "lang": "en"
+}

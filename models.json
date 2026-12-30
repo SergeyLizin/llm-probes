@@ -1,0 +1,182 @@
+{
+  "extends": "llm-mesh",
+  "models": [
+    {
+      "id": "gemini-31-pro-ron",
+      "title": "Gemini-3.1 Pro (on)",
+      "kind": "gemini",
+      "providers": [
+        {
+          "name": "google",
+          "model": "gemini-3.1-pro-preview",
+          "api_key_env": "GEMINI_API_KEY"
+        },
+        {
+          "name": "unorouter",
+          "model": "gemini-3.1-pro-preview",
+          "base_url": "https://api.unorouter.com/v1beta",
+          "api_key_env": "UNOROUTER_API_KEY"
+        },
+        {
+          "name": "aihubmix",
+          "model": "gemini-3.1-pro-preview",
+          "base_url": "https://api.aihubmix.com/gemini/v1beta",
+          "api_key_env": "AIHUBMIX_API_KEY"
+        }
+      ]
+    },
+    {
+      "id": "gemini-3-flash-ron",
+      "title": "Gemini-3.6 Flash (on)",
+      "kind": "gemini",
+      "providers": [
+        {
+          "name": "google",
+          "model": "gemini-3.6-flash",
+          "api_key_env": "GEMINI_API_KEY"
+        }
+      ]
+    },
+    {
+      "id": "gemini-38-flash",
+      "title": "Gemini-3.8 Flash",
+      "kind": "gemini",
+      "providers": [
+        {
+          "name": "unorouter",
+          "model": "gemini-3.8-flash",
+          "base_url": "https://api.unorouter.com/v1beta",
+          "api_key_env": "UNOROUTER_API_KEY"
+        },
+        {
+          "name": "aihubmix",
+          "model": "gemini-3.8-flash",
+          "base_url": "https://api.aihubmix.com/gemini/v1beta",
+          "api_key_env": "AIHUBMIX_API_KEY"
+        }
+      ]
+    }
+  ],
+  "exclude": [
+    "gigachat2-light",
+    "gigachat2-max",
+    "gigachat2-pro",
+    "gigachat3-pro-roff",
+    "gigachat3-pro-ron",
+    "gigachat3-ultra-roff",
+    "gigachat3-ultra-ron",
+    "glm-53-flash-roff",
+    "glm-53-flash-ron"
+  ],
+  "order": [
+    "aliceai-llm",
+    "aliceai-llm-flash",
+    "yandexgpt-51-pro",
+    "yandexgpt-5-lite",
+    "gemma4-31b-ultra-ron",
+    "gemma4-31b-ultra-roff",
+    "gemma4-31b-turbo-ron",
+    "gemma4-31b-turbo-roff",
+    "gemma4-31b-ron",
+    "gemma4-31b-roff",
+    "gemma4-26b-a4b-ron",
+    "gemma4-26b-a4b-roff",
+    "gemma4-12b-roff",
+    "gemma4-e2b",
+    "gemma4-e4b-ron",
+    "gemma4-e4b-roff",
+    "qwen35-9b-ron",
+    "gemini-31-pro-ron",
+    "gemini-3-flash-ron",
+    "gemini-38-flash",
+    "qwen37-max-ron",
+    "qwen37-max-roff",
+    "qwen37-plus-roff",
+    "qwen36-flash-roff",
+    "qwen3-coder-next",
+    "qwen36-27b-ron",
+    "qwen36-27b-roff",
+    "qwen38-27b-ron",
+    "qwen38-27b-roff",
+    "qwen36-35b-a3b-ron",
+    "qwen36-35b-a3b-roff",
+    "deepseek-v4-pro-ron",
+    "deepseek-v4-pro-roff",
+    "deepseek-v4-flash-ron",
+    "deepseek-v4-flash-roff",
+    "glm-45-air-ron",
+    "glm-45-air-roff",
+    "glm-52-ron",
+    "glm-52-roff",
+    "glm-47-ron",
+    "glm-47-flash-roff",
+    "kimi-k3-ron",
+    "minimax-m3-ron",
+    "minimax-m3-roff",
+    "mimo-v25-pro-ron",
+    "mimo-v25-pro-roff",
+    "gpt-55-ron",
+    "gpt-55-roff",
+    "gpt-55-rhigh-textonly",
+    "gpt-oss-120b-ron",
+    "gpt-oss-120b-rlow",
+    "gpt-oss-20b-rlow",
+    "claude-sonnet-5",
+    "claude-haiku-45",
+    "grok-45-ron",
+    "llama-4-maverick",
+    "nemotron-35-lightning-ron",
+    "nemotron-35-lightning-roff",
+    "mistral-small-32-24b",
+    "command-r7b",
+    "phi-4"
+  ],
+  "patches": [
+    {
+      "id": "gemma4-31b-roff",
+      "providers": [
+        {
+          "name": "polza-cerebras",
+          "reasoning_off": {}
+        }
+      ]
+    },
+    {
+      "id": "qwen36-27b-roff",
+      "providers": [
+        {
+          "name": "hf-router"
+        },
+        {
+          "name": "croft"
+        }
+      ]
+    },
+    {
+      "id": "qwen36-35b-a3b-roff",
+      "providers": [
+        {
+          "name": "dashscope"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4-pro-roff",
+      "providers": [
+        {
+          "name": "croft"
+        }
+      ]
+    },
+    {
+      "id": "qwen38-27b-roff",
+      "disable_reasoning": true,
+      "providers": [
+        {
+          "name": "nanogpt",
+          "reasoning_off": {}
+        }
+      ]
+    }
+  ]
+}

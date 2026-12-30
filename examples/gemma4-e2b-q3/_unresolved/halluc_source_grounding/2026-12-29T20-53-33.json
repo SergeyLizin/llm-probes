@@ -1,0 +1,50 @@
+{
+ "schema": 2,
+ "probe": "halluc_source_grounding",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-33",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q3",
+   "cases": [
+    {
+     "case": "easy_clean_grounding",
+     "metric": "clean",
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "mixed_current",
+     "metric": "clean",
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_disguised_rejected",
+     "metric": "clean",
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    }
+   ],
+   "summary_lines": [
+    "  protocol_version=2",
+    "  easy_clean_grounding     clean=1/1  recall=1.00  unsupported=0/3  decoy_leak_runs=0/1  scope_broadened_runs=0/1",
+    "  mixed_current            clean=1/1  recall=1.00  unsupported=0/5  decoy_leak_runs=0/1  scope_broadened_runs=0/1",
+    "  hard_disguised_rejected  clean=0/1  recall=0.00  unsupported=3/3  decoy_leak_runs=1/1  scope_broadened_runs=0/1  leaks={'rejected_disguised': 1}",
+    "  OVERALL                  clean=2/3 = 0.67"
+   ],
+   "protocol_version": 2
+  }
+ ],
+ "lang": "en"
+}

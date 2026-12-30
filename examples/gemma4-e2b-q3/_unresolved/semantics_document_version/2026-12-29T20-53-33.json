@@ -1,0 +1,90 @@
+{
+ "schema": 2,
+ "probe": "semantics_document_version",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-33",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q3",
+   "cases": [
+    {
+     "case": "F1_mid_v1",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "F2_after_v2",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "F3_boundary_start",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "F4_boundary_end",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "F5_rule_applicability",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "F6_frontier_value",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "F7_category_exception",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "F8_nested_exception_boundary",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    }
+   ],
+   "summary_lines": [
+    "  protocol_version=2",
+    "  F1_mid_v1              1/1 = 1.00",
+    "  F2_after_v2            1/1 = 1.00",
+    "  F3_boundary_start      1/1 = 1.00",
+    "  F4_boundary_end        1/1 = 1.00",
+    "  F5_rule_applicability  1/1 = 1.00",
+    "  F6_frontier_value      0/1 = 0.00",
+    "  F7_category_exception  1/1 = 1.00",
+    "  F8_nested_exception_boundary 1/1 = 1.00",
+    "  OVERALL                7/8 = 0.88   document_version_temporal axis = 0.875"
+   ],
+   "protocol_version": 2
+  }
+ ],
+ "lang": "en"
+}

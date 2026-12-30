@@ -1,0 +1,80 @@
+{
+ "schema": 2,
+ "probe": "lang_constraint_satisfaction",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-33",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q3",
+   "cases": [
+    {
+     "case": "T0_anchor_one_fact",
+     "metric": "all_pass",
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "T1_budget14",
+     "metric": "all_pass",
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "T2_budget11",
+     "metric": "all_pass",
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "T3_budget9",
+     "metric": "all_pass",
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "T4_budget7",
+     "metric": "all_pass",
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "T_top_budget6",
+     "metric": "all_pass",
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    }
+   ],
+   "summary_lines": [
+    "  protocol_version=2",
+    "  K1_anchor_single         satisfaction=1.00  all_pass=1/1",
+    "  K2_two_independent       satisfaction=1.00  all_pass=1/1",
+    "  K3_three_independent     satisfaction=0.67  all_pass=0/1  провалено: required_present×1",
+    "  K4_four_independent      satisfaction=0.75  all_pass=0/1  провалено: required_present×1",
+    "  K5_frontier_tension      satisfaction=0.80  all_pass=0/1  провалено: required_present×1",
+    "  constraint_satisfaction axis = 0.843",
+    "  [лестница C0, в балл оси НЕ входит]",
+    "    T0_anchor_one_fact       all_pass=0/1 = 0.00  провалено: required_present×1",
+    "    T1_budget14              all_pass=0/1 = 0.00  провалено: required_present×1",
+    "    T2_budget11              all_pass=0/1 = 0.00  провалено: required_present×1",
+    "    T3_budget9               all_pass=0/1 = 0.00  провалено: required_present×1, max_words×1",
+    "    T4_budget7               all_pass=0/1 = 0.00  провалено: required_present×1, max_words×1",
+    "    T_top_budget6            all_pass=0/1 = 0.00  провалено: deadline_line×1, max_words_v2×1"
+   ],
+   "protocol_version": 2
+  }
+ ],
+ "lang": "en"
+}

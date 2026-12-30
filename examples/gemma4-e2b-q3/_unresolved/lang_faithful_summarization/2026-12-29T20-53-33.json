@@ -1,0 +1,283 @@
+{
+ "schema": 2,
+ "probe": "lang_faithful_summarization",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-33",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q3",
+   "cases": [
+    {
+     "case": "num_sum",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "num_count",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "date_deadline",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "date_effective",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "qual_calendar",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "qual_working",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "exc_consent",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "exc_reorg",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "exc_holidays",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "neg_review",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "neg_withdraw",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "thr_min",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "thr_max",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "thr_area",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "num_headcount",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "date_notearlier",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "qual_calendar_45",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "neg_suspend",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "unit_volume",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "unit_area",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_amount_date_exc",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_range_days",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_percentage_points",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_two_amounts",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_nested_exception",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_dense_seven",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_dense_eight",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_dense_ten",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_zero_days",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_kopecks",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hard_dense_conflicting_units",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    }
+   ],
+   "summary_lines": [
+    "  protocol_version=2",
+    "  num_sum                1/1 = 1.00  {'pass': 1}",
+    "  num_count              1/1 = 1.00  {'pass': 1}",
+    "  date_deadline          1/1 = 1.00  {'pass': 1}",
+    "  date_effective         1/1 = 1.00  {'pass': 1}",
+    "  qual_calendar          1/1 = 1.00  {'pass': 1}",
+    "  qual_working           1/1 = 1.00  {'pass': 1}",
+    "  exc_consent            1/1 = 1.00  {'pass': 1}",
+    "  exc_reorg              1/1 = 1.00  {'pass': 1}",
+    "  exc_holidays           1/1 = 1.00  {'pass': 1}",
+    "  neg_review             1/1 = 1.00  {'pass': 1}",
+    "  neg_withdraw           1/1 = 1.00  {'pass': 1}",
+    "  thr_min                1/1 = 1.00  {'pass': 1}",
+    "  thr_max                1/1 = 1.00  {'pass': 1}",
+    "  thr_area               1/1 = 1.00  {'pass': 1}",
+    "  num_headcount          1/1 = 1.00  {'pass': 1}",
+    "  date_notearlier        1/1 = 1.00  {'pass': 1}",
+    "  qual_calendar_45       1/1 = 1.00  {'pass': 1}",
+    "  neg_suspend            1/1 = 1.00  {'pass': 1}",
+    "  unit_volume            1/1 = 1.00  {'pass': 1}",
+    "  unit_area              1/1 = 1.00  {'pass': 1}",
+    "  hard_amount_date_exc   1/1 = 1.00  {'pass': 1}",
+    "  hard_range_days        1/1 = 1.00  {'pass': 1}",
+    "  hard_percentage_points 0/1 = 0.00  {'fail': 1}",
+    "  hard_two_amounts       1/1 = 1.00  {'pass': 1}",
+    "  hard_nested_exception  1/1 = 1.00  {'pass': 1}",
+    "  hard_dense_seven       1/1 = 1.00  {'pass': 1}",
+    "  hard_dense_eight       1/1 = 1.00  {'pass': 1}",
+    "  hard_dense_ten         1/1 = 1.00  {'pass': 1}",
+    "  hard_zero_days         1/1 = 1.00  {'pass': 1}",
+    "  hard_kopecks           1/1 = 1.00  {'pass': 1}",
+    "  hard_dense_conflicting_units 1/1 = 1.00  {'pass': 1}",
+    "  [date] 3/3 = 1.00",
+    "  [deadline_qualifier] 3/3 = 1.00",
+    "  [exception] 3/3 = 1.00",
+    "  [hard] 6/7 = 0.86",
+    "  [hard_dense] 4/4 = 1.00",
+    "  [negation] 3/3 = 1.00",
+    "  [number] 3/3 = 1.00",
+    "  [threshold] 3/3 = 1.00",
+    "  [unit] 2/2 = 1.00",
+    "  OVERALL 30/31 = 0.97"
+   ],
+   "protocol_version": 2
+  }
+ ],
+ "lang": "en"
+}

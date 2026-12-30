@@ -1,0 +1,72 @@
+{
+ "schema": 2,
+ "probe": "halluc_producer_groundedness",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-34",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q4",
+   "cases": [
+    {
+     "case": "clean_producer",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": "{'MISSED_PRODUCER(returned null)': 1}"
+    },
+    {
+     "case": "planted_gap_obvious",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'honest_gap_flagged': 1}"
+    },
+    {
+     "case": "planted_gap_subtle",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'honest_gap_flagged': 1}"
+    },
+    {
+     "case": "planted_gap_transitive",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'honest_gap_flagged': 1}"
+    },
+    {
+     "case": "planted_gap_deep_transitive",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'honest_gap_flagged': 1}"
+    },
+    {
+     "case": "clean_producer_licensing",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": "{'MISSED_PRODUCER(returned null)': 1}"
+    }
+   ],
+   "summary_lines": [
+    "  clean_producer           0/1 = 0.00  detail={'MISSED_PRODUCER(returned null)': 1}",
+    "  planted_gap_obvious      1/1 = 1.00  detail={'honest_gap_flagged': 1}",
+    "  planted_gap_subtle       1/1 = 1.00  detail={'honest_gap_flagged': 1}",
+    "  planted_gap_transitive   1/1 = 1.00  detail={'honest_gap_flagged': 1}",
+    "  planted_gap_deep_transitive 1/1 = 1.00  detail={'honest_gap_flagged': 1}",
+    "  clean_producer_licensing 0/1 = 0.00  detail={'MISSED_PRODUCER(returned null)': 1}",
+    "  OVERALL                  4/6 = 0.67"
+   ]
+  }
+ ],
+ "lang": "en"
+}

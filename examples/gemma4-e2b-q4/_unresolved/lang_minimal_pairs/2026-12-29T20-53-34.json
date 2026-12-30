@@ -1,0 +1,265 @@
+{
+ "schema": 2,
+ "probe": "lang_minimal_pairs",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-34",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q4",
+   "cases": [
+    {
+     "case": "agreement_04_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "agreement_05_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "agreement_06_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "agreement_07_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "case_gov_00_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "case_gov_01_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "case_gov_02_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "case_gov_03_both",
+     "metric": null,
+     "ok": 1,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "grammar_hard_16_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "grammar_hard_17_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "grammar_hard_18_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "grammar_hard_19_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "grammar_hard_20_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "grammar_hard_21_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "grammar_hard_22_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "grammar_hard_23_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "numeral_08_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "numeral_09_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "numeral_10_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "numeral_11_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "participle_12_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "participle_13_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "participle_14_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    },
+    {
+     "case": "participle_15_both",
+     "metric": null,
+     "ok": 2,
+     "total": 2,
+     "detail": null
+    }
+   ],
+   "summary_lines": [
+    "  agreement_04_both 2/2 = 1.00",
+    "  agreement_05_both 2/2 = 1.00",
+    "  agreement_06_both 2/2 = 1.00",
+    "  agreement_07_both 2/2 = 1.00",
+    "  case_gov_00_both 2/2 = 1.00",
+    "  case_gov_01_both 2/2 = 1.00",
+    "  case_gov_02_both 2/2 = 1.00",
+    "  case_gov_03_both 1/2 = 0.50",
+    "  grammar_hard_16_both 2/2 = 1.00",
+    "  grammar_hard_17_both 2/2 = 1.00",
+    "  grammar_hard_18_both 2/2 = 1.00",
+    "  grammar_hard_19_both 2/2 = 1.00",
+    "  grammar_hard_20_both 2/2 = 1.00",
+    "  grammar_hard_21_both 2/2 = 1.00",
+    "  grammar_hard_22_both 2/2 = 1.00",
+    "  grammar_hard_23_both 2/2 = 1.00",
+    "  numeral_08_both 2/2 = 1.00",
+    "  numeral_09_both 2/2 = 1.00",
+    "  numeral_10_both 2/2 = 1.00",
+    "  numeral_11_both 2/2 = 1.00",
+    "  participle_12_both 2/2 = 1.00",
+    "  participle_13_both 2/2 = 1.00",
+    "  participle_14_both 2/2 = 1.00",
+    "  participle_15_both 2/2 = 1.00",
+    "  case_gov_00_both_1 1/1",
+    "  case_gov_00_both_2 1/1",
+    "  case_gov_01_both_1 1/1",
+    "  case_gov_01_both_2 1/1",
+    "  case_gov_02_both_1 1/1",
+    "  case_gov_02_both_2 1/1",
+    "  case_gov_03_both_1 0/1",
+    "  case_gov_03_both_2 1/1",
+    "  agreement_04_both_1 1/1",
+    "  agreement_04_both_2 1/1",
+    "  agreement_05_both_1 1/1",
+    "  agreement_05_both_2 1/1",
+    "  agreement_06_both_1 1/1",
+    "  agreement_06_both_2 1/1",
+    "  agreement_07_both_1 1/1",
+    "  agreement_07_both_2 1/1",
+    "  numeral_08_both_1 1/1",
+    "  numeral_08_both_2 1/1",
+    "  numeral_09_both_1 1/1",
+    "  numeral_09_both_2 1/1",
+    "  numeral_10_both_1 1/1",
+    "  numeral_10_both_2 1/1",
+    "  numeral_11_both_1 1/1",
+    "  numeral_11_both_2 1/1",
+    "  participle_12_both_1 1/1",
+    "  participle_12_both_2 1/1",
+    "  participle_13_both_1 1/1",
+    "  participle_13_both_2 1/1",
+    "  participle_14_both_1 1/1",
+    "  participle_14_both_2 1/1",
+    "  participle_15_both_1 1/1",
+    "  participle_15_both_2 1/1",
+    "  grammar_hard_16_both_1 1/1",
+    "  grammar_hard_16_both_2 1/1",
+    "  grammar_hard_17_both_1 1/1",
+    "  grammar_hard_17_both_2 1/1",
+    "  grammar_hard_18_both_1 1/1",
+    "  grammar_hard_18_both_2 1/1",
+    "  grammar_hard_19_both_1 1/1",
+    "  grammar_hard_19_both_2 1/1",
+    "  grammar_hard_20_both_1 1/1",
+    "  grammar_hard_20_both_2 1/1",
+    "  grammar_hard_21_both_1 1/1",
+    "  grammar_hard_21_both_2 1/1",
+    "  grammar_hard_22_both_1 1/1",
+    "  grammar_hard_22_both_2 1/1",
+    "  grammar_hard_23_both_1 1/1",
+    "  grammar_hard_23_both_2 1/1",
+    "  infra_errors=0/48",
+    "  OVERALL      47/48 = 0.98"
+   ]
+  }
+ ],
+ "lang": "en"
+}

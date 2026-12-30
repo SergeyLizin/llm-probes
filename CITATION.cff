@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use llm-probes, please cite it as below."
+title: "llm-probes: case-by-case comparison of language models before and after a change"
+type: software
+authors:
+  - family-names: Lizin
+    given-names: Sergey
+repository-code: "https://github.com/SergeyLizin/llm-probes"
+license: MIT

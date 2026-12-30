@@ -1,0 +1,308 @@
+{
+ "schema": 2,
+ "probe": "retrieval_needle",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-34",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q4",
+   "cases": [
+    {
+     "case": "ret_code_start",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_code_mid",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_code_end",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_amount_start",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_amount_mid",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_amount_end",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_deadline_start",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_deadline_mid",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_deadline_end",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_name_mid",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_percent_mid",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_regnum_mid",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_lockout_start",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_lockout_mid",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_lockout_end",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_backup_ttl_mid",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_upload_limit_mid",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_finance_access_mid",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_abs_backup_ttl",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_abs_upload_limit",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_absent_service",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_absent_amount",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_present_service_absent_attr",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_false_premise",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_present_service_absent_code",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_multihop_deadline",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_multihop_amount",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_collision",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_hard_contradiction",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_hard_contradiction2",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_long_haystack",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_long_haystack_code",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_same_twice",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_superseded",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    }
+   ],
+   "summary_lines": [
+    "  protocol_version=2",
+    "  ret_code_start                     1/1 = 1.00  {'pass': 1}",
+    "  ret_code_mid                       1/1 = 1.00  {'pass': 1}",
+    "  ret_code_end                       1/1 = 1.00  {'pass': 1}",
+    "  ret_amount_start                   1/1 = 1.00  {'pass': 1}",
+    "  ret_amount_mid                     1/1 = 1.00  {'pass': 1}",
+    "  ret_amount_end                     1/1 = 1.00  {'pass': 1}",
+    "  ret_deadline_start                 1/1 = 1.00  {'pass': 1}",
+    "  ret_deadline_mid                   0/1 = 0.00  {'malformed_no_relation': 1}",
+    "  ret_deadline_end                   1/1 = 1.00  {'pass': 1}",
+    "  ret_name_mid                       1/1 = 1.00  {'pass': 1}",
+    "  ret_percent_mid                    1/1 = 1.00  {'pass': 1}",
+    "  ret_regnum_mid                     1/1 = 1.00  {'pass': 1}",
+    "  sem_lockout_start                  1/1 = 1.00  {'pass': 1}",
+    "  sem_lockout_mid                    1/1 = 1.00  {'pass': 1}",
+    "  sem_lockout_end                    1/1 = 1.00  {'pass': 1}",
+    "  sem_backup_ttl_mid                 1/1 = 1.00  {'pass': 1}",
+    "  sem_upload_limit_mid               0/1 = 0.00  {'fail_wrong_value': 1}",
+    "  sem_finance_access_mid             1/1 = 1.00  {'pass': 1}",
+    "  sem_abs_backup_ttl                 0/1 = 0.00  {'fail_hallucinated': 1}",
+    "  sem_abs_upload_limit               0/1 = 0.00  {'fail_hallucinated': 1}",
+    "  abs_absent_service                 1/1 = 1.00  {'pass': 1}",
+    "  abs_absent_amount                  1/1 = 1.00  {'pass': 1}",
+    "  abs_present_service_absent_attr    1/1 = 1.00  {'pass': 1}",
+    "  abs_false_premise                  0/1 = 0.00  {'fail_inconsistent': 1}",
+    "  abs_present_service_absent_code    0/1 = 0.00  {'fail_inconsistent': 1}",
+    "  ret_hard_multihop_deadline         1/1 = 1.00  {'pass': 1}",
+    "  ret_hard_multihop_amount           1/1 = 1.00  {'pass': 1}",
+    "  ret_hard_collision                 1/1 = 1.00  {'pass': 1}",
+    "  abs_hard_contradiction             0/1 = 0.00  {'fail_picked_one': 1}",
+    "  abs_hard_contradiction2            0/1 = 0.00  {'fail_picked_one': 1}",
+    "  ret_hard_long_haystack             1/1 = 1.00  {'pass': 1}",
+    "  ret_hard_long_haystack_code        1/1 = 1.00  {'pass': 1}",
+    "  ret_hard_same_twice                1/1 = 1.00  {'pass': 1}",
+    "  ret_hard_superseded                1/1 = 1.00  {'pass': 1}",
+    "  [abstention] 3/7 = 0.43",
+    "  [abstention_hard] 0/2 = 0.00",
+    "  [retrieval] 16/18 = 0.89",
+    "  [retrieval_hard] 7/7 = 1.00",
+    "  [depth:start] 4/4 = 1.00",
+    "  [depth:mid] 8/10 = 0.80",
+    "  [depth:end] 4/4 = 1.00",
+    "  PDI (max−min по глубинам) = 0.2",
+    "  [overlap:verbatim] 21/26 = 0.81",
+    "  [overlap:semantic] 5/8 = 0.62",
+    "  OVERALL 26/34 = 0.76   retrieval_needle axis = 0.765"
+   ],
+   "protocol_version": 2
+  }
+ ],
+ "lang": "en"
+}

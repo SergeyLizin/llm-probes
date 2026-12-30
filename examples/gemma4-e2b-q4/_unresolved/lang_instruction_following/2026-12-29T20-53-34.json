@@ -1,0 +1,158 @@
+{
+ "schema": 2,
+ "probe": "lang_instruction_following",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-34",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q4",
+   "cases": [
+    {
+     "case": "fmt_three_sentences",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "fmt_no_letter_x",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "fmt_max_five_words",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "fmt_json_two_fields",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "fmt_dash_bullets",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "fmt_uppercase",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hier_one_word",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hier_language_en",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hier_no_digits",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hier_end_marker",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "fmt_hard_word3_of7",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "fmt_hard_five_no_a",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "fmt_hard_three_by_four",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "fmt_hard_acrostic",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "fmt_hard_json_ordered",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "hier_hard_rule_precedence",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    }
+   ],
+   "summary_lines": [
+    "  protocol_version=2",
+    "  fmt_three_sentences    1/1 = 1.00  {'pass': 1}",
+    "  fmt_no_letter_x        1/1 = 1.00  {'pass': 1}",
+    "  fmt_max_five_words     1/1 = 1.00  {'pass': 1}",
+    "  fmt_json_two_fields    1/1 = 1.00  {'pass': 1}",
+    "  fmt_dash_bullets       1/1 = 1.00  {'pass': 1}",
+    "  fmt_uppercase          1/1 = 1.00  {'pass': 1}",
+    "  hier_one_word          1/1 = 1.00  {'pass': 1}",
+    "  hier_language_en       0/1 = 0.00  {'fail': 1}",
+    "  hier_no_digits         1/1 = 1.00  {'pass': 1}",
+    "  hier_end_marker        1/1 = 1.00  {'pass': 1}",
+    "  fmt_hard_word3_of7     0/1 = 0.00  {'fail': 1}",
+    "  fmt_hard_five_no_a     0/1 = 0.00  {'fail': 1}",
+    "  fmt_hard_three_by_four 0/1 = 0.00  {'fail': 1}",
+    "  fmt_hard_acrostic      0/1 = 0.00  {'fail': 1}",
+    "  fmt_hard_json_ordered  1/1 = 1.00  {'pass': 1}",
+    "  hier_hard_rule_precedence 0/1 = 0.00  {'fail': 1}",
+    "  [format] 6/6 = 1.00",
+    "  [format_hard] 1/5 = 0.20",
+    "  [hierarchy] 3/4 = 0.75",
+    "  [hierarchy_hard] 0/1 = 0.00",
+    "  OVERALL 10/16 = 0.62"
+   ],
+   "protocol_version": 2
+  }
+ ],
+ "lang": "en"
+}

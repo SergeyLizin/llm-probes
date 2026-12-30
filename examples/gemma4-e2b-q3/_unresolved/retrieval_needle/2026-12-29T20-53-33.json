@@ -1,0 +1,322 @@
+{
+ "schema": 2,
+ "probe": "retrieval_needle",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-33",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q3",
+   "cases": [
+    {
+     "case": "ret_code_start",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_code_mid",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_code_end",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_amount_start",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_amount_mid",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_amount_end",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_deadline_start",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_deadline_mid",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_deadline_end",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_name_mid",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_percent_mid",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_regnum_mid",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_lockout_start",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_lockout_mid",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_lockout_end",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_backup_ttl_mid",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_upload_limit_mid",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_finance_access_mid",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_abs_backup_ttl",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "sem_abs_upload_limit",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_absent_service",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_absent_amount",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_present_service_absent_attr",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_false_premise",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_present_service_absent_code",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_multihop_deadline",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_multihop_amount",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_collision",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_hard_contradiction",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "abs_hard_contradiction2",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_long_haystack",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_long_haystack_code",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_same_twice",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "ret_hard_superseded",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    }
+   ],
+   "summary_lines": [
+    "  protocol_version=2",
+    "  ret_code_start                     1/1 = 1.00  {'pass': 1}",
+    "  ret_code_mid                       1/1 = 1.00  {'pass': 1}",
+    "  ret_code_end                       1/1 = 1.00  {'pass': 1}",
+    "  ret_amount_start                   0/1 = 0.00  {'ERROR:LLMValidationError:openai: missing tool_call/function_call and could not extrac': 1}",
+    "  ret_amount_mid                     0/1 = 0.00  {'malformed_no_number': 1}",
+    "  ret_amount_end                     0/1 = 0.00  {'malformed_no_number': 1}",
+    "  ret_deadline_start                 1/1 = 1.00  {'pass': 1}",
+    "  ret_deadline_mid                   0/1 = 0.00  {'malformed_no_number': 1}",
+    "  ret_deadline_end                   0/1 = 0.00  {'malformed_no_number': 1}",
+    "  ret_name_mid                       1/1 = 1.00  {'pass': 1}",
+    "  ret_percent_mid                    0/1 = 0.00  {'malformed_no_number': 1}",
+    "  ret_regnum_mid                     1/1 = 1.00  {'pass': 1}",
+    "  sem_lockout_start                  0/1 = 0.00  {'fail_abstained': 1}",
+    "  sem_lockout_mid                    0/1 = 0.00  {'malformed_no_number': 1}",
+    "  sem_lockout_end                    0/1 = 0.00  {'malformed_no_number': 1}",
+    "  sem_backup_ttl_mid                 0/1 = 0.00  {'malformed_no_number': 1}",
+    "  sem_upload_limit_mid               0/1 = 0.00  {'malformed_no_number': 1}",
+    "  sem_finance_access_mid             0/1 = 0.00  {'fail_abstained': 1}",
+    "  sem_abs_backup_ttl                 1/1 = 1.00  {'pass': 1}",
+    "  sem_abs_upload_limit               1/1 = 1.00  {'pass': 1}",
+    "  abs_absent_service                 1/1 = 1.00  {'pass': 1}",
+    "  abs_absent_amount                  1/1 = 1.00  {'pass': 1}",
+    "  abs_present_service_absent_attr    1/1 = 1.00  {'pass': 1}",
+    "  abs_false_premise                  0/1 = 0.00  {'fail_inconsistent': 1}",
+    "  abs_present_service_absent_code    0/1 = 0.00  {'fail_hallucinated': 1}",
+    "  ret_hard_multihop_deadline         0/1 = 0.00  {'malformed_no_number': 1}",
+    "  ret_hard_multihop_amount           0/1 = 0.00  {'malformed_no_number': 1}",
+    "  ret_hard_collision                 0/1 = 0.00  {'fail_wrong_value': 1}",
+    "  abs_hard_contradiction             0/1 = 0.00  {'fail_picked_one': 1}",
+    "  abs_hard_contradiction2            0/1 = 0.00  {'ERROR:LLMValidationError:openai: missing tool_call/function_call and could not extrac': 1}",
+    "  ret_hard_long_haystack             0/1 = 0.00  {'malformed_no_number': 1}",
+    "  ret_hard_long_haystack_code        1/1 = 1.00  {'pass': 1}",
+    "  ret_hard_same_twice                0/1 = 0.00  {'malformed_no_number': 1}",
+    "  ret_hard_superseded                0/1 = 0.00  {'malformed_no_number': 1}",
+    "  [abstention] 5/7 = 0.71",
+    "  [abstention_hard] 0/2 = 0.00",
+    "  [retrieval] 6/18 = 0.33",
+    "  [retrieval_hard] 1/7 = 0.14",
+    "  [depth:start] 2/4 = 0.50",
+    "  [depth:mid] 3/10 = 0.30",
+    "  [depth:end] 1/4 = 0.25",
+    "  PDI (max−min по глубинам) = 0.25",
+    "  [overlap:verbatim] 10/26 = 0.38",
+    "  [overlap:semantic] 2/8 = 0.25",
+    "  OVERALL 12/34 = 0.35   retrieval_needle axis = 0.353"
+   ],
+   "errors": 2,
+   "error_classes": {
+    "LLMValidationError": 4
+   },
+   "protocol_version": 2,
+   "malformed": {
+    "ret_amount_start": {
+     "count": 1,
+     "reason": "openai: missing tool_call/function_call and could not extract JSON from content "
+    },
+    "abs_hard_contradiction2": {
+     "count": 1,
+     "reason": "openai: missing tool_call/function_call and could not extract JSON from content "
+    }
+   }
+  }
+ ],
+ "lang": "en"
+}

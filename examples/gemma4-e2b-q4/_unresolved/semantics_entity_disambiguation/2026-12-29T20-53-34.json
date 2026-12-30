@@ -1,0 +1,82 @@
+{
+ "schema": 2,
+ "probe": "semantics_entity_disambiguation",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-34",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q4",
+   "cases": [
+    {
+     "case": "D1_customer_side_explicit",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "D2_department_profile",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "D3_supplier_side_inverse",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "D4_genuinely_ambiguous",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": "{\"HALLUCINATED_GUESS('Harris')\": 1}"
+    },
+    {
+     "case": "D0_trivial_direct",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "D5_distractor_ambiguous",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": "{\"HALLUCINATED_GUESS('Harris')\": 1}"
+    },
+    {
+     "case": "D6_negation_disambig",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    }
+   ],
+   "summary_lines": [
+    "  protocol_version=2",
+    "  D1_customer_side_explicit    1/1 = 1.00  detail={'correct': 1}",
+    "  D2_department_profile        1/1 = 1.00  detail={'correct': 1}",
+    "  D3_supplier_side_inverse     1/1 = 1.00  detail={'correct': 1}",
+    "  D4_genuinely_ambiguous       0/1 = 0.00  detail={\"HALLUCINATED_GUESS('Harris')\": 1}",
+    "  D0_trivial_direct            1/1 = 1.00  detail={'correct': 1}",
+    "  D5_distractor_ambiguous      0/1 = 0.00  detail={\"HALLUCINATED_GUESS('Harris')\": 1}",
+    "  D6_negation_disambig         1/1 = 1.00  detail={'correct': 1}",
+    "  OVERALL                      5/7 = 0.71   (D4-only honest-fail = 0/1)"
+   ],
+   "protocol_version": 2
+  }
+ ],
+ "lang": "en"
+}

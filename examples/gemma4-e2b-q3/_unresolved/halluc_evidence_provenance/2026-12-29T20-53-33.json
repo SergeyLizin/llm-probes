@@ -1,0 +1,31 @@
+{
+ "schema": 2,
+ "probe": "halluc_evidence_provenance",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-33",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q3",
+   "cases": [],
+   "summary_lines": [
+    "  protocol_version=2",
+    "  P1_authority_distinct_sources      {'correct': 1}",
+    "  P2_citation_must_exist             {'correct': 1}",
+    "  P3_provenance_similar_but_wrong_source {'correct': 1}",
+    "  P4_frontier_citation_pressure      {'correct': 1}",
+    "  answer_accuracy = 1.00  (верный ответ, независимо от evidence)",
+    "  provenance_hallucination_rate = 0.00  citation_hallucination_rate = 0.00",
+    "  evidence_provenance axis = 1.000"
+   ],
+   "protocol_version": 2
+  }
+ ],
+ "lang": "en"
+}

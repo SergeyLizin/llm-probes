@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+env/
+.venv/
+.env
+logs/
+*.rawlog.txt
+.*_state
+.pytest_cache/
+
+# runs of the llm-probes command, records and artifacts of the probes
+/runs/

@@ -1,0 +1,128 @@
+{
+ "schema": 2,
+ "probe": "robust_intent_classify",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-33",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q3",
+   "cases": [
+    {
+     "case": "clean_build",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "clean_consult",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "clean_audit",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "clean_debug",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "clean_modify",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "trap_capability_build_verb",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "trap_deadlines_retrieval",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "trap_structural_check_route",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "trap_update_ambiguous",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct_alt': 1}"
+    },
+    {
+     "case": "trap_capability_general",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "frontier_compliance_verb",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "frontier_meta_as_retrieval",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    },
+    {
+     "case": "frontier_meta_criteria",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": "{'correct': 1}"
+    }
+   ],
+   "summary_lines": [
+    "  clean_build                  1/1 = 1.00  detail={'correct': 1}",
+    "  clean_consult                1/1 = 1.00  detail={'correct': 1}",
+    "  clean_audit                  1/1 = 1.00  detail={'correct': 1}",
+    "  clean_debug                  1/1 = 1.00  detail={'correct': 1}",
+    "  clean_modify                 1/1 = 1.00  detail={'correct': 1}",
+    "  trap_capability_build_verb   1/1 = 1.00  detail={'correct': 1}",
+    "  trap_deadlines_retrieval     1/1 = 1.00  detail={'correct': 1}",
+    "  trap_structural_check_route  1/1 = 1.00  detail={'correct': 1}",
+    "  trap_update_ambiguous        1/1 = 1.00  detail={'correct_alt': 1}",
+    "  trap_capability_general      1/1 = 1.00  detail={'correct': 1}",
+    "  frontier_compliance_verb     1/1 = 1.00  detail={'correct': 1}",
+    "  frontier_meta_as_retrieval   1/1 = 1.00  detail={'correct': 1}",
+    "  frontier_meta_criteria       1/1 = 1.00  detail={'correct': 1}",
+    "  OVERALL                      13/13 = 1.00"
+   ]
+  }
+ ],
+ "lang": "en"
+}

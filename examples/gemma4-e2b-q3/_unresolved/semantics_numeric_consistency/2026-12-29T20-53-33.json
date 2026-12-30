@@ -1,0 +1,74 @@
+{
+ "schema": 2,
+ "probe": "semantics_numeric_consistency",
+ "model": "_unresolved",
+ "recorded_at": "2026-12-29T20-53-33",
+ "argv": [
+  "--checkpoint-set",
+  "--n",
+  "1"
+ ],
+ "routes": [
+  {
+   "id": null,
+   "provider": null,
+   "label": "gemma4-e2b-q3",
+   "cases": [
+    {
+     "case": "T1_add_days_simple",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "T2_working_days",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "T3_quorum_fractional",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "T4_percent_threshold",
+     "metric": null,
+     "ok": 1,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "T5_days_between",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    },
+    {
+     "case": "T6_compound_leap",
+     "metric": null,
+     "ok": 0,
+     "total": 1,
+     "detail": null
+    }
+   ],
+   "summary_lines": [
+    "  protocol_version=2",
+    "  T1_add_days_simple     0/1 = 0.00",
+    "  T2_working_days        0/1 = 0.00",
+    "  T3_quorum_fractional   1/1 = 1.00",
+    "  T4_percent_threshold   1/1 = 1.00",
+    "  T5_days_between        0/1 = 0.00",
+    "  T6_compound_leap       0/1 = 0.00",
+    "  OVERALL                2/6 = 0.33   numeric_temporal_consistency axis = 0.333"
+   ],
+   "protocol_version": 2
+  }
+ ],
+ "lang": "en"
+}
